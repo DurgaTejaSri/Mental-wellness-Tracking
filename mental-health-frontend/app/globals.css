@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* ==============================
+   SweetAlert2 Toast Custom Style
+   ============================== */
+
+.swal2-popup.swal2-toast {
+  background: #111827 !important;
+  color: #fff !important;
+  border-radius: 12px !important;
+  padding: 14px 16px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25) !important;
+}
+
+.swal2-toast .swal2-title {
+  color: #fff !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+.swal2-toast .swal2-html-container {
+  color: #d1d5db !important;
+}
+
+.swal2-success-ring {
+  border-color: #22c55e !important;
+}
+
+.swal2-icon.swal2-success {
+  border-color: #22c55e !important;
+  color: #22c55e !important;
+}
+
+.swal2-timer-progress-bar {
+  background: #22c55e !important;
+}
+
+.swal2-close {
+  color: #ffffff !important;
+}
+
+.swal2-popup.swal2-toast:hover {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35) !important;
+}
